@@ -1,7 +1,7 @@
 
 ## Branch Names
 
-The branching strategy coding standard can be found  [here](https://github.com/).
+The branching strategy coding standard can be found  [here](https://github.com/MirceaDumitrescu/javascript-webgame/wiki/Branching-Strategy).
 
 Ensure your branch mirrors the ticket number and has the title associated with it. For example
 
